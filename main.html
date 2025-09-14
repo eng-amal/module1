@@ -1,0 +1,97 @@
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>حجز الفندق — فندق الورود</title>
+  <link rel="stylesheet" href="/styles/style1.css" />
+</head>
+<body>
+  <header>
+    <div class="container top-bar">
+      <div class="brand">
+        <div class="logo">🌸</div>
+        <div>
+          <div>فندق الورود</div>
+          <div class="slogan">جمال ورقة لكل لحظة</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#rooms">الغرف</a></li>
+          <li><a href="#gallery">المعرض</a></li>
+          <li><a href="#about">عن الفندق</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="cover">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1600&auto=format&fit=crop" alt="غرفة رومانسية">
+        </div>
+        <div class="info">
+          <div class="title-row">
+            <div>
+              <div class="hotel-name">فندق الورود</div>
+              <div class="rating">⭐ 4.8 · إطلالة خلابة · سبا فاخر</div>
+            </div>
+            <div class="price-box">
+              <div class="price">من 250 ر.س / الليلة</div>
+              <div class="offer">خصم خاص للعضوات</div>
+            </div>
+          </div>
+          <p class="desc" id="about">فندق الورود يقدم لكِ تجربة مليئة بالألوان والهدوء. الغرف مزينة بالزهور والديكورات الوردية، مع خدمات استجمام مميزة .</p>
+          <div class="gallery" id="gallery">
+            <img src="/imgs/11.jpg" alt="اللوبي">
+            <img src="/imgs/12.jpg" alt="مسبح وردي">
+            <img src="/imgs/13.jpg" alt="غرفة ">
+            <img src="/imgs/14.jpg" alt="السبا">
+          </div>
+        </div>
+      </div>
+
+      <aside class="booking" aria-labelledby="booking-title">
+        <h3 id="booking-title">نموذج الحجز</h3>
+        <form action="#" method="post">
+          <div class="form-grid">
+            <div><label for="fullName">الاسم الكامل</label><input type="text" id="fullName" name="fullName" placeholder="اسمك الكامل" required></div>
+            <div><label for="phone">الهاتف</label><input type="tel" id="phone" name="phone" placeholder="05XXXXXXXX" required></div>
+            <div><label for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" placeholder="name@example.com" required></div>
+            <div><label for="room">نوع الغرفة</label>
+              <select id="room" name="room">
+                <option>غرفة قياسية وردية</option>
+                <option>جناح </option>
+                <option>غرفة ديلوكس بإطلالة</option>
+              </select>
+            </div>
+            <div><label for="checkin">تاريخ الوصول</label><input type="date" id="checkin" name="checkin" required></div>
+            <div><label for="checkout">تاريخ المغادرة</label><input type="date" id="checkout" name="checkout" required></div>
+            <div><label for="guests">عدد النزيلات</label><input type="number" id="guests" name="guests" min="1" max="10" value="2"></div>
+            <div><label for="requests">طلبات خاصة</label><textarea id="requests" name="requests" placeholder="مثال: زهور إضافية، جلسة سبا..."></textarea></div>
+            <div class="full"><div class="actions"><button type="submit" class="primary">تأكيد الحجز</button><button type="reset" class="ghost">إعادة تعيين</button></div></div>
+          </div>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand">فندق الورود</div>
+        <div class="address">العنوان: شارع الزهور 7، المدينة</div>
+        <div class="socials"><a href="#">انستاجرام</a><a href="#">سناب شات</a><a href="#">تيك توك</a></div>
+      </div>
+      <div class="footer-col" style="text-align:left">
+        <div class="footer-title">تواصلي معنا</div>
+        <div class="phone">هاتف: 05X-XXXXXXX</div>
+        <div class="email">البريد: flowers@example.com</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
