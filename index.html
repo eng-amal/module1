@@ -11,7 +11,7 @@
 <nav>
 
   <ul>
-      <img src="/imgs/1.png" alt="" height="50" width="50"/>
+      <img src="/imgs/1.png" alt="" class="logo"/>
     <li><a target="_blank" href="index.html">Home</a> </li>
      <li> <a target="_blank" href="#Booking">Booking</a></li>
     <li> <a target="_blank" href="#contact">contact us</a></li>
@@ -37,12 +37,14 @@
     manage keyboard shortcut
     w3 school
     -->
+     <form method="post">
     <h2>book your room</h2>
     <summary>enjoy your staying with us</summary>
-    <label> your name:</label>
-    <input type="text" />
+   
+    <label for="your name"> your name:</label>
+    <input type="text" name="yname" placeholder="type your name" required/>
     <br />
-    <label> country:</label>
+    <label for="country"> country:</label>
     <select name="country" id="country">
       <option>select ...</option>
       <option>saudi</option>
@@ -52,10 +54,10 @@
     </select>
     <br />
     <label> arival date:</label>
-    <input type="date" />
+    <input type="date" name="adate" />
     <br />
     <label> departure date:</label>
-    <input type="date" />
+    <input type="date"  name="ddate"/>
     <br />
     <label> room type:</label>
     <br />
@@ -71,17 +73,18 @@
     <label> service type :</label>
     <br />
     <label> wifi</label>
-    <input type="checkbox"  />
+    <input type="checkbox" name="wifi" />
     <br />
     <label> swim pool</label>
-    <input type="checkbox" />
+    <input type="checkbox" name="spool"/>
     <br />
     <label> sea view</label>
-    <input type="checkbox" />
+    <input type="checkbox"  name="sview"/>
     <br />
-    <input type="submit" >
+    <input type="submit" value="postdata" >
+    
     </div>
-   
+   </form>
 </section>
     <footer>
       <div id="contact">
